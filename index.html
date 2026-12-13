@@ -363,6 +363,8 @@ const cu=(r,l)=>H&&l.length<3&&H[slug(r)]?'\n💡 '+H[slug(r)][L].c:'';
 const hist=h=>'<dl>'+[['o','🌍'],['e','🕰️'],['s','📣'],['c','💡']].map(([k,i])=>'<dt>'+i+' '+T('h'+k)+'</dt><dd>'+esc(h[k])+'</dd>').join('')+'</dl>'+(h.d?'<p class="dd">⚠️ '+esc(h.d)+'</p>':'');
 function pop(l,n){$('pc').innerHTML=l.map(r=>`<div class="t">${lb(r,n)}</div><h2>${nm(r)}</h2><p>${ds(r)}</p><button class="mo" data-s="${slug(r)}" aria-expanded="false">${T('sm')}</button><div class="hs" hidden></div>`).join('<hr>')+'<a class="wa"'+(AND||IOS?'':' target="_blank" rel="noopener"')+' href="'+wal('🎺 Bugle\n'+l.map(r=>lb(r,n)+' · '+nm(r)+'\n'+ds(r)+cu(r,l)).join('\n\n')+'\n\n'+T('oy')+'\n'+link(l,n))+'">'+T('wa')+'</a>';$('pop').className='o';clearTimeout(pt);pt=setTimeout(()=>$('pop').className='',20000)}
 $('x').onclick=()=>{$('pop').className=''};
+let pd;$('pop').onpointerdown=e=>{pd=e.target};
+$('pop').onclick=e=>{if(e.target===$('pop')&&pd===e.target){clearTimeout(pt);$('pop').className=''}};
 $('pc').addEventListener('click',async e=>{const b=e.target.closest('.mo');if(!b)return;const bx=b.nextElementSibling;
 if(!bx.hidden){bx.hidden=true;b.textContent=T('sm');b.setAttribute('aria-expanded','false');return}
 const j=H||await loadH(),h=j&&j[b.dataset.s];
