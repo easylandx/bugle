@@ -362,9 +362,12 @@ let done=0;const go=()=>{if(done)return;done=1;if(!on){on=true;ui()}cut();l.forE
 let H=null,hp=null;
 const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 function loadH(){return hp||(hp=fetch('historia.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>(H=j)).catch(()=>{hp=null;return null}))}
-const cu=(r,l)=>H&&l.length<3&&H[slug(r)]?'\n💡 '+H[slug(r)][L].c:'';
 const hist=h=>'<dl>'+[['o','🌍'],['e','🕰️'],['s','📣'],['c','💡']].map(([k,i])=>'<dt>'+i+' '+T('h'+k)+'</dt><dd>'+esc(h[k])+'</dd>').join('')+'</dl>'+(h.d?'<p class="dd">⚠️ '+esc(h.d)+'</p>':'');
-function pop(l,n){$('pc').innerHTML=l.map(r=>`<div class="t">${lb(r,n)}</div><h2>${nm(r)}</h2><p>${ds(r)}</p><button class="mo" data-s="${slug(r)}" aria-expanded="false">${T('sm')}</button><div class="hs" hidden></div>`).join('<hr>')+'<a class="wa"'+(AND||IOS?'':' target="_blank" rel="noopener"')+' href="'+wal('🎺 Bugle\n'+l.map(r=>lb(r,n)+' · '+nm(r)+'\n'+ds(r)+cu(r,l)).join('\n\n')+'\n\n'+T('oy')+'\n'+link(l,n))+'">'+T('wa')+'</a>';$('pop').className='o';clearTimeout(pt);pt=setTimeout(()=>$('pop').className='',20000)}
+// Mensaje de WhatsApp: cada sonido va con toda su información, esté o no abierto «Saber más».
+const full=h=>[['o','🌍'],['e','🕰️'],['s','📣'],['c','💡']].map(([k,i])=>i+' *'+T('h'+k)+':* '+h[k]).join('\n')+(h.d?'\n⚠️ '+h.d:'');
+const share=(l,n)=>wal('🎺 Bugle\n'+l.map(r=>lb(r,n)+' · '+nm(r)+'\n'+ds(r)+(H&&H[slug(r)]?'\n\n'+full(H[slug(r)][L]):'')).join('\n\n')+'\n\n'+T('oy')+'\n'+link(l,n));
+function pop(l,n){$('pc').innerHTML=l.map(r=>`<div class="t">${lb(r,n)}</div><h2>${nm(r)}</h2><p>${ds(r)}</p><button class="mo" data-s="${slug(r)}" aria-expanded="false">${T('sm')}</button><div class="hs" hidden></div>`).join('<hr>')+'<a class="wa"'+(AND||IOS?'':' target="_blank" rel="noopener"')+' href="'+share(l,n)+'">'+T('wa')+'</a>';$('pop').className='o';clearTimeout(pt);pt=setTimeout(()=>$('pop').className='',20000);
+if(!H){const w=$('pc').querySelector('.wa');loadH().then(()=>{if(H&&w)w.href=share(l,n)})}}
 $('x').onclick=()=>{$('pop').className=''};
 let pd;$('pop').onpointerdown=e=>{pd=e.target};
 $('pop').onclick=e=>{if(e.target===$('pop')&&pd===e.target){clearTimeout(pt);$('pop').className=''}};
