@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Bugle</title>
+<meta name="description" content="Toques de corneta, campanas, sirenas y cañonazos de todo el mundo, cada uno a su hora.">
+<link rel="canonical" href="https://easylandx.github.io/bugle/">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZiMDAwIi8+PHN0b3Agb2Zmc2V0PSIuNDUiIHN0b3AtY29sb3I9IiNmZjNkNmUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM2YTNkZjAiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTIiIGZpbGw9InVybCgjZykiLz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjU2IDI1Nikgc2NhbGUoMC45NikgdHJhbnNsYXRlKC0yOTAgLTIxOCkiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KPHBhdGggZD0iTTEwNCAyMzJIMzIyIiBzdHJva2Utd2lkdGg9IjMwIi8+CjxwYXRoIGQ9Ik0xNjggMjMyYy01MiAwLTUyIDkyIDAgOTJoOThjNTIgMCA1Mi05MiAwLTkyIiBzdHJva2Utd2lkdGg9IjMwIi8+CjxwYXRoIGQ9Ik0xMDAgMjA0djU2IiBzdHJva2Utd2lkdGg9IjI4Ii8+PC9nPgo8cGF0aCBkPSJNMzAwIDIxNkMzNDUgMjE0IDM3MiAxODUgMzk4IDE1MFE0MTIgMTM3IDQxNSAxNTZWMzA4UTQxMiAzMjcgMzk4IDMxNEMzNzIgMjc5IDM0NSAyNTAgMzAwIDI0OFoiIGZpbGw9IiNmZmYiLz4KPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlNjAwIiBzdHJva2Utd2lkdGg9IjIwIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik00MTAgMTA4bDIwLTMwTTQ0NiAxNzBsMzQtMTZNNDUyIDIzMmg0MCIvPjwvZz48L2c+PC9zdmc+" type="image/svg+xml">
+<link rel="icon" href="favicon.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0a1f5c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bugle">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bugle">
+<meta property="og:title" content="Bugle">
+<meta property="og:description" content="Toques de corneta, campanas, sirenas y cañonazos de todo el mundo, cada uno a su hora.">
+<meta property="og:url" content="https://easylandx.github.io/bugle/">
+<meta property="og:image" content="https://easylandx.github.io/bugle/bugle-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="Bugle es una app de reloj con agenda diaria de toques de corneta, campanas, sirenas y cañonazos de todo el mundo. Muestra día y hora con segundos, suena cada toque a su hora con sonidos sintetizados y abre una ventana emergente. Estética latón oscuro, parecida a un reloj de cuartel. Disponible en español e inglés, con botón de información y filtros por categoría y subcategoría. Incluye horas de oración calculadas por el sol, modo reloj de mesa y compartir por WhatsApp.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{color-scheme:dark;--bg:#0a1f5c;--card:rgba(0,10,50,.4);--ink:#ffffff;--mut:#d6e2ff;--br:#3df07a;--ln:rgba(255,255,255,.28);--bl:#ffe600;--ti:#ff4545;--cx:#111;--k0:#ff4545;--k1:#ffe600;--k2:#4db8ff;--k3:#3df07a;--k4:#c77dff;--k5:#ff9f45;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root{color-scheme:dark;--bg:#0a1f5c;--card:rgba(0,10,50,.4);--ink:#ffffff;--mut:#d6e2ff;--br:#3df07a;--ln:rgba(255,255,255,.28);--bl:#ffe600;--ti:#ff4545;--cx:#111;--k0:#ff4545;--k1:#ffe600;--k2:#4db8ff;--k3:#3df07a}}
+*{box-sizing:border-box}
+html,body{margin:0;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.w{--px:max(24px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));max-width:760px;margin-inline:auto;padding-inline:var(--px);padding-block-end:0}#top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);margin-inline:calc(var(--px)*-1);padding-inline:var(--px);padding-block-start:14px;padding-block-end:4px;border-block-end:1px solid var(--ln)}body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--g1,#050b3a);z-index:6}#ag{position:relative;padding-block-start:12px;padding-block-end:40px}.bar{display:flex;align-items:center;justify-content:space-between}.tl{display:flex;align-items:center;gap:14px}
+h1{margin:0;font-size:30px;letter-spacing:.04em;color:var(--ti);font-weight:800}
+#dt{text-align:center;color:var(--mut);margin-block-start:6px;text-transform:capitalize;font-size:15px}
+#ck{text-align:center;font:700 clamp(44px,13vw,78px)/1.1 Consolas,"Lucida Console","SF Mono",Menlo,"DejaVu Sans Mono",monospace;font-variant-numeric:tabular-nums;color:var(--bl);margin-block:2px;letter-spacing:.02em}
+#nx{text-align:center;color:var(--mut);font-size:15px;min-height:22px}
+#bt,#pa{display:block;margin-inline:auto;margin-block-start:10px;padding-block:9px;padding-inline:22px;border-radius:30px;border:1px solid var(--br);background:transparent;color:var(--ink);font:inherit;font-size:16px;cursor:pointer}
+#bt.on{background:var(--br);color:#1a140a}
+h2.s{font-size:13px;letter-spacing:.25em;text-transform:uppercase;color:var(--br);margin-block:14px 2px;font-weight:400}
+.h{color:var(--mut);font-size:13px;margin-block:0 8px}#ag h2.s{margin-block:26px 10px}#lg{display:flex;gap:6px;background:none;border:0;padding:0;cursor:pointer}#lg i{display:block;width:32px;height:22px;opacity:.4;border-radius:4px;overflow:hidden;border:2px solid transparent}#lg i.a{opacity:1;border-color:var(--br)}#lg svg{width:100%;height:100%;display:block}#inf,#tm{width:34px;height:34px;border-radius:50%;border:2px solid var(--br);background:none;color:var(--br);font:700 18px system-ui,sans-serif;cursor:pointer;padding:0}.i{text-align:left}.i h2{text-align:center}.i ul{padding-inline-start:18px;line-height:1.5;margin-block:8px 16px}.i li{margin-block-end:6px}#x{display:block;margin-inline:auto}.ch.sb{margin-block-start:6px;margin-block-end:6px;flex-wrap:nowrap;overflow-x:auto;padding-block:3px}.sr{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-block-start:10px}.sr #bt,.sr #pa{margin:0}#pa.on{background:var(--bl);border-color:var(--bl);color:#1a140a}.r.now{border-color:var(--bl);box-shadow:0 0 0 3px var(--bl);opacity:1}#vo{width:120px;accent-color:var(--br)}#tb{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:linear-gradient(180deg,var(--g1,#050b3a),var(--g2,#1a2fa0));z-index:20;text-align:center;padding-inline:24px;cursor:pointer}#tb.o{display:flex}#tc{font:700 clamp(56px,19vw,210px)/1 Consolas,"Lucida Console","SF Mono",Menlo,monospace;color:var(--bl);text-shadow:0 0 30px var(--bl)}#td{font-size:clamp(16px,3vw,28px);color:var(--mut);text-transform:capitalize}#tn{font-size:clamp(16px,3vw,28px)}#tx{color:var(--mut)}.wa{display:block;width:fit-content;margin-inline:auto;margin-block-end:12px;padding-block:10px;padding-inline:20px;border-radius:24px;background:#25d366;color:#05220f;font-weight:700;text-decoration:none}.ch.sb button{flex:none;white-space:nowrap;font-size:11px;padding-block:3px;padding-inline:10px}.k0{--c:var(--k0)}.k1{--c:var(--k1)}.k2{--c:var(--k2)}.k3{--c:var(--k3)}.k4{--c:var(--k4)}.k5{--c:var(--k5)}.r{border-inline-start:5px solid var(--c,var(--br))}.r.nx{border-inline-start-color:var(--c)}.ch{display:flex;flex-wrap:wrap;gap:6px}.ch button{border:2px solid var(--c);background:var(--c);color:var(--cx);border-radius:20px;padding-block:5px;padding-inline:12px;font:700 12px system-ui,sans-serif;cursor:pointer}body{background:linear-gradient(180deg,var(--g1,#050b3a),var(--g2,#1a2fa0)) fixed;min-height:100vh}#ck{text-shadow:0 2px 12px rgba(0,0,0,.45)}#top{background:color-mix(in srgb,var(--g1,#050b3a) 88%,transparent);backdrop-filter:blur(8px)}.c{background:var(--g1,#0a1f5c)}.ch button.off{background:transparent;color:var(--c)}.r{box-shadow:0 2px 12px rgba(0,0,0,.18)}@media (prefers-color-scheme:dark){#ck{text-shadow:0 0 22px var(--bl)}h1{text-shadow:0 0 18px var(--ti)}.r.nx{box-shadow:0 0 0 2px var(--br),0 0 20px var(--br)}#bt.on{box-shadow:0 0 16px var(--br)}.ch button:not(.off){box-shadow:0 0 12px var(--c)}}
+.r{display:flex;gap:16px;padding-block:12px;padding-inline:14px;border:1px solid var(--ln);background:var(--card);border-radius:10px;margin-block-end:8px;cursor:pointer}
+.r b{font:600 15px system-ui,-apple-system,Arial,sans-serif;font-variant-numeric:tabular-nums;color:var(--bl);min-width:60px}
+.r h3{margin:0 0 3px;font-size:16px;font-weight:600}
+.r p{margin:0;color:var(--mut);font-size:14px;line-height:1.4}
+.r.p{opacity:.45}
+.r.nx{border-color:var(--br);box-shadow:0 0 0 1px var(--br)}
+#pop{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.6);padding-inline:20px;z-index:30}
+#pop.o{display:flex}
+.c{max-width:420px;width:100%;max-height:80vh;overflow:auto;background:var(--card);border:2px solid var(--br);border-radius:16px;padding-block:24px;padding-inline:24px;text-align:center}
+.c h2{margin:6px 0;font-size:24px;color:var(--bl)}
+.c .t{font:600 15px system-ui,sans-serif;color:var(--br)}
+.c p{line-height:1.5;margin-block:8px 18px}
+.c hr{border:0;border-top:1px solid var(--ln);margin-block:14px}
+#x{padding-block:10px;padding-inline:26px;border-radius:24px;border:0;background:var(--br);color:#1a140a;font:inherit;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="w">
+<div id="top">
+<div class="bar"><h1><a href="https://easylandx.github.io/bugle/" style="display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZiMDAwIi8+PHN0b3Agb2Zmc2V0PSIuNDUiIHN0b3AtY29sb3I9IiNmZjNkNmUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM2YTNkZjAiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTIiIGZpbGw9InVybCgjZykiLz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjU2IDI1Nikgc2NhbGUoMC45NikgdHJhbnNsYXRlKC0yOTAgLTIxOCkiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KPHBhdGggZD0iTTEwNCAyMzJIMzIyIiBzdHJva2Utd2lkdGg9IjMwIi8+CjxwYXRoIGQ9Ik0xNjggMjMyYy01MiAwLTUyIDkyIDAgOTJoOThjNTIgMCA1Mi05MiAwLTkyIiBzdHJva2Utd2lkdGg9IjMwIi8+CjxwYXRoIGQ9Ik0xMDAgMjA0djU2IiBzdHJva2Utd2lkdGg9IjI4Ii8+PC9nPgo8cGF0aCBkPSJNMzAwIDIxNkMzNDUgMjE0IDM3MiAxODUgMzk4IDE1MFE0MTIgMTM3IDQxNSAxNTZWMzA4UTQxMiAzMjcgMzk4IDMxNEMzNzIgMjc5IDM0NSAyNTAgMzAwIDI0OFoiIGZpbGw9IiNmZmYiLz4KPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlNjAwIiBzdHJva2Utd2lkdGg9IjIwIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik00MTAgMTA4bDIwLTMwTTQ0NiAxNzBsMzQtMTZNNDUyIDIzMmg0MCIvPjwvZz48L2c+PC9zdmc+" alt="" width="40" height="40">Bugle</a></h1><div class="tl"><button id="lg" aria-label="Idioma / Language"></button><button id="tm" aria-label="Modo reloj de mesa"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button><button id="inf" aria-label="Info">i</button></div></div>
+<div id="dt"></div>
+<div id="ck">00:00:00</div>
+<div id="nx"></div>
+<div class="sr"><button id="bt"></button><button id="pa"></button><input id="vo" type="range" min="0" max="100" value="80" aria-label="Volumen"></div>
+
+<div class="ch" id="ct" style="margin-block-start:12px"></div>
+<div class="ch sb" id="sb"></div>
+</div>
+<div id="ag"></div>
+<footer style="text-align:center;font-size:13px;padding-block-end:24px"><a href="https://easylandx.github.io/" style="color:var(--mut)">© 2026 EasyLandX</a></footer>
+</div>
+<div id="tb"><div id="td"></div><div id="tc"></div><div id="tn"></div><small id="tx"></small></div>
+<div id="pop"><div class="c"><div id="pc"></div><button id="x">Cerrar</button></div></div>
+<script>
+const RAW=`06:30|*|W:3|Limpieza de cubierta|Aviso naval para baldear y ordenar los espacios antes de la jornada.
+06:40|*|B:C|Llamada a cuadras|Caballería: atender, limpiar y alimentar al ganado antes de formar.
+06:50|*|B:C|Primera llamada|Preaviso de 10 minutos antes del toque principal.
+07:00|1-6|B:R|Diana|Toque oficial de despertar y comienzo de la actividad en el cuartel.
+07:00|0|B:R2|Diana floreada|Versión alegre y adornada de la Diana, propia de domingos.
+07:15|*|B:M|Rancho (desayuno)|Llamada al comedor para la primera comida del día.
+07:30|*|B:T|Llamada a enfermería|Acuden al botiquín quienes necesiten reconocimiento médico.
+07:45|*|B:C|Asamblea|Llamada general para formar en el patio de armas y pasar lista.
+07:55|*|B:F|A la bandera|Atención y honores previos al izado de la bandera.
+08:00|*|B:C|Llamada al trabajo|Inicio efectivo de las labores ordinarias del día.
+08:15|*|B:M|Fajina|Señal de descanso breve o transición entre tareas matinales.
+08:30|*|B:C|Llamada a oficiales|Convocatoria de mandos para novedades y órdenes del día.
+12:00|*|B:M|Rancho (almuerzo)|Llamada al comedor para la comida del mediodía.
+12:15|*|B:F|Parlamento|Antiguo toque de tregua o diálogo; hoy, reunión o puesta en común.
+12:30|*|B:M|Correo|Aviso de reparto de correspondencia y comunicaciones.
+13:00|*|B:C|Atención|Alerta para escuchar una orden o comunicado general.
+15:30|*|B:C|Llamada a cuadras (tarde)|Segunda revisión y cuidado de los animales.
+15:45|*|B:M|Abrevar|Toque para dar de beber al ganado.
+16:30|*|B:T|Fin de actividad|Cierre de los trabajos ordinarios de la tarde.
+17:00|*|B:T|Retreta|Primer aviso vespertino de recogida y fin de jornada.
+17:05|*|B:F|A la bandera (arriado)|Honores durante el arriado de la bandera.
+17:15|*|B:F|Toque de paseo|La tropa sale libre de servicio del acuartelamiento.
+17:30|*|B:M|Rancho (cena)|Llamada a la cena en horario europeo temprano.
+18:00|*|B:T|Relevo de guardia|Cambio oficial de los puestos de vigilancia.
+18:15|*|B:C|Arresto / Prevención|Control y revista del personal sancionado o en prevención.
+21:00|*|B:L|Último puesto (Last Post)|Toque británico del final del día; honra a los caídos.
+21:02|*|B:O|Rouse|Toque enérgico posterior al Último puesto: el despertar, la continuidad.
+21:30|*|B:T|Retreta nocturna|Recogida en dormitorios y paso de lista final.
+22:00|*|B:S|Silencio|Apagado de luces y descanso nocturno obligatorio.
+09:00|1-5|B:C|Instrucción|Bloque formativo y táctico de la mañana laboral.
+10:15|1-5|B:C|Llamada a clase|Inicio del bloque de clases.
+11:45|1-5|B:T|Alto el fuego|Pausa de la instrucción.
+14:30|1-5|B:M|Fagina|Bloque de tareas de la tarde.
+11:00|1|W:2|Honores de pito|Saludo naval con chifle para recibir a autoridades el lunes.
+14:00|2,4|B:C|Botas y sillas|Caballería: preparar el equipo de monta y salir a ejercicio.
+10:30|3|B:A|Incendio|Alarma para el simulacro de incendios.
+10:30|4|B:A|Generala|Alarma general para formar rápido toda la unidad.
+15:00|5|B:H|A la carga|Toque de ataque que cierra la semana operativa.
+09:00|6|B:U|La Bienvenue|Trompa de caza que abre la jornada cinegética.
+09:30|6|B:U|Avistamiento|Trompa de caza: la pieza ha sido avistada.
+18:30|6|B:U|Halali|Trompa de caza que cierra la jornada.
+09:50|6|D:R|Llamada del ayudante|Práctica de banda de guerra.
+10:00|6|D:R|Redobles y floreos|Exhibición de banda de guerra.
+11:30|6|W:2|Campamento scout (mañana)|Silbato y corneta para las actividades scout.
+20:30|6|W:2|Campamento scout (velada)|Señal de la velada scout.
+16:00|0,6|B:Q|Llamada al poste (Call to the Post)|Corneta hípica que llama a los caballos a la pista.
+09:30|0|K:3|Servicio religioso|Llamada a misa o culto dominical.
+13:30|0|B:M|Rancho británico (Roast Beef of Old England)|Toque de la Armada británica para la comida especial del domingo.
+10:00|D1,15|B:M|Paga|Anuncia el cobro de haberes (días 1 y 15).
+11:00|F11-11|B:L|Último puesto (Armisticio)|Hora 11 del día 11 del mes 11.
+11:02|F11-11|B:O|Rouse (Armisticio)|Cierre de la conmemoración del Armisticio.
+04:00|*|X:8|Semantron / Dewel|Golpes sobre tabla o losas para despertar a la comunidad ortodoxa.
+05:00|*|K:3|Maitines y Laudes|Primer toque de campana antes del amanecer, oración matinal.
+05:00|*|G|Akatsuki no Kane / Tak Bat|Gran campana o gong de templo que anuncia el amanecer.
+05:30|*|X:10|Han (zazen)|Mazo sobre tabla, cada vez más rápido, que llama a meditar.
+06:00|*|D:T|Taiko de santuario (apertura)|Tambor que abre las puertas del santuario sintoísta.
+18:00|*|D:T|Taiko de santuario (cierre)|Tambor que cierra las puertas del santuario.
+09:00|*|K:3|Tercia|Inicio del bloque de trabajo o estudio de la mañana.
+12:00|*|K:9|Sexta y Ángelus|Pausa del mediodía para el rezo breve y el almuerzo.
+15:00|*|K:3|Nona|Rezo de media tarde y vuelta a las labores.
+18:00|*|K:9|Ángelus vespertino|Toque de campanas de pueblo al final de la tarde.
+21:00|*|K:3|Completas|Último rezo; empieza el Gran Silencio.
+06:30|*|M:T|Radio Taiso|Piano por megafonía para la gimnasia matinal colectiva.
+08:00|*|M:D|Chōrei|Timbre de oficinas y fábricas para la reunión de inicio de turno.
+08:30|*|M:K|Kin-kon-kan-kon (inicio)|Carrillón escolar japonés: inicio de las clases.
+08:55|1-5|M:H|Hassha Melody|Melodía de estación de tren: cierre de puertas y salida.
+12:00|*|M:I|Hirudoki no Chaimu|Melodía municipal que anuncia la hora del almuerzo.
+13:00|*|M:K|Kin-kon-kan-kon (fin)|Carrillón escolar japonés: fin de las clases.
+17:00|*|M:Y|Yuuyake Koyake|Melodía del atardecer: fin de la jornada y los niños a casa.
+21:00|*|X:2|Hi no Yōjin|Dos golpes de tacos de madera: apagar braseros, prevenir incendios.
+06:00|*|N|Sirena de cambio de turno (mañana)|Sirena de fábrica o mina: relevo del primer turno.
+14:00|*|N|Sirena de cambio de turno (tarde)|Relevo del segundo turno de 8 horas.
+22:00|*|N|Sirena de cambio de turno (noche)|Relevo del tercer turno de 8 horas.
+12:00|*|C|Noon Gun (Ciudad del Cabo)|Cañonazo desde Signal Hill que marca el mediodía exacto.
+13:00|1-6|C|One O’Clock Gun (Edimburgo)|Cañonazo del Castillo, para sincronizar los relojes de los barcos.
+21:00|*|C|Cañonazo de las nueve (La Habana)|Disparo en La Cabaña que anunciaba el cierre de murallas y puerto.
+xx:00|*|B:J|Hejnał Mariacki (Cracovia)|Trompeta desde la torre de Santa María hacia los cuatro puntos; se corta en seco por el vigía medieval.
+xx:00|*|S|Picar la hora (guardia de barco)|Campana de barco: una campanada por media hora de guardia, hasta 8 cada 4 horas.
+xx:30|*|S|Picar la media hora (guardia de barco)|Campana de barco: suma una campanada cada 30 minutos.`;
+const TU={R:"g1c1e1G3g1c1e1G3g1c1e1G1e1c1e1G1C3",R2:"g.5c.5e.5G1g.5c.5e.5G1e.5G.5C1G.5e.5G1C1G.5C.5e.5G.5C3",C:"c1c1c1c2e1e1e1e2G1G1G2C3",M:"G1G1G1e1G1G1G1e1G1e1c1e1G3",F:"g2c1c1e2e1e1G3G1G1C4",T:"G1e1c1e1G1e1c1g3",A:"G.5G.5G.5G.5G.5G.5G.5G.5C3",H:"c.5e.5G.5C1c.5e.5G.5C1G.5G.5C2G.5C3",Q:"g.5c.5e.5G1e.5G.5C1C.5G.5e.5G1e.5c.5g3",U:"e1e1e2G1G1G2C1G1e1G1e3",L:"g2c4c1c1e3c1e1G4G1G1e2c3",O:"c.5e.5G1c.5e.5G1c.5e.5G1C3",S:"g.6g.4c3g.6g.4c3g.6c.4e3g.6c.4e3g.5c.5e1c1e3c4",J:"c1e1G1C1G1e1c2G1C1G.3"};
+const MT={T:"c1e1G1e1c1e1G1C2",D:"C1e1",K:"e1G1C1G2",H:"e.5G.5C.5G.5C1",I:"G1C1e1G2",Y:"G1G1e1G1C2G1e1c1e2c3"};
+const FQ={g:196,c:262,e:330,G:392,C:523};
+const EN=`Deck cleaning|Naval call to wash down and tidy the spaces before the day begins.
+Stables call|Cavalry: tend, clean and feed the animals before forming up.
+First call|Ten-minute warning before the main call.
+Reveille|Official wake-up call and start of activity in the barracks.
+Flourished reveille|A cheerful, ornamented version of Reveille, typical of Sundays.
+Mess call (breakfast)|Call to the dining hall for the first meal of the day.
+Sick call|Those needing a medical check-up report to the infirmary.
+Assembly|General call to form up on the parade ground and take roll.
+To the colours|Attention and honours before the flag is raised.
+Work call|Start of the day’s ordinary duties.
+Fatigue call|Short break or transition between morning tasks.
+Officers’ call|Commanders are summoned for news and orders of the day.
+Mess call (lunch)|Call to the dining hall for the midday meal.
+Parley|Old call for a truce or talks; today, a meeting or huddle.
+Mail call|Announces the delivery of mail and messages.
+Attention|Alert to listen to an order or general announcement.
+Stables call (afternoon)|Second check and care of the animals.
+Watering call|Call to water the animals.
+End of activity|Close of the afternoon’s ordinary work.
+Retreat|First evening call to gather and end the working day.
+To the colours (lowering)|Honours while the flag is lowered.
+Leave call|Troops leave the barracks, free of duty.
+Mess call (dinner)|Call to dinner, at an early European time.
+Changing of the guard|Official relief of the watch posts.
+Arrest / Confinement|Check and roll call of personnel under sanction or confinement.
+Last Post|British call marking the end of the day; honours the fallen.
+Rouse|Brisk call after the Last Post: awakening and continuity.
+Night retreat|Return to dormitories and final roll call.
+Taps|Lights out and compulsory night rest.
+Training|Teaching and tactical block of the working morning.
+Class call|Start of the class block.
+Cease fire|Pause in the training.
+Afternoon fatigue|Block of afternoon tasks.
+Piping honours|Naval whistle salute to welcome authorities on Monday.
+Boots and saddles|Cavalry: prepare riding gear and head out to exercise.
+Fire|Alarm for the fire drill.
+General alarm|General alarm to form up the whole unit quickly.
+Charge|Attack call that closes the operational week.
+La Bienvenue|Hunting horn that opens the hunt.
+Sighting|Hunting horn: the quarry has been spotted.
+Halali|Hunting horn that closes the hunt.
+Adjutant’s call|Drum corps practice.
+Drum rolls and flourishes|Drum corps display.
+Scout camp (morning)|Whistle and bugle for scout activities.
+Scout camp (evening)|Signal for the scout evening.
+Call to the Post|Racing bugle calling the horses to the track.
+Religious service|Call to Sunday mass or worship.
+British mess call (Roast Beef of Old England)|Royal Navy call announcing the special Sunday meal.
+Pay call|Announces pay day (the 1st and 15th).
+Last Post (Armistice)|The 11th hour of the 11th day of the 11th month.
+Rouse (Armistice)|Closes the Armistice commemoration.
+Semantron / Dewel|Strikes on a board or stone slabs to wake the Orthodox community.
+Matins and Lauds|First bell before dawn, morning prayer.
+Akatsuki no Kane / Tak Bat|Great temple bell or gong announcing the dawn.
+Han (zazen)|Mallet on a wooden board, ever faster, calling to meditation.
+Shrine taiko (opening)|Drum opening the gates of the Shinto shrine.
+Shrine taiko (closing)|Drum closing the shrine gates.
+Terce|Start of the morning work or study block.
+Sext and Angelus|Midday pause for short prayer and lunch.
+None|Mid-afternoon prayer and return to work.
+Evening Angelus|Village church bells at the end of the afternoon.
+Compline|Last prayer of the day; the Great Silence begins.
+Radio Taiso|Piano over loudspeakers for collective morning exercise.
+Chōrei|Bell in offices and factories for the start-of-shift meeting.
+Kin-kon-kan-kon (start)|Japanese school chime: classes begin.
+Hassha Melody|Train-station jingle: doors close and the train departs.
+Hirudoki no Chaimu|Municipal melody announcing lunchtime.
+Kin-kon-kan-kon (end)|Japanese school chime: classes end.
+Yuuyake Koyake|Sunset melody: end of the workday and children head home.
+Hi no Yōjin|Two wooden clacks: put out the braziers, prevent fires.
+Shift-change siren (morning)|Factory or mine siren: first shift changeover.
+Shift-change siren (afternoon)|Second 8-hour shift changeover.
+Shift-change siren (night)|Third 8-hour shift changeover.
+Noon Gun (Cape Town)|Cannon shot from Signal Hill marking exact noon.
+One O’Clock Gun (Edinburgh)|Castle cannon, to synchronise ships’ clocks.
+Nine O’Clock Gun (Havana)|Shot at La Cabaña announcing the closing of the walls and port.
+Hejnał Mariacki (Kraków)|Trumpet from St. Mary’s tower to the four directions; cut short in memory of the medieval watchman.
+Ship’s bell (watch)|Ship’s bell: one stroke per half-hour of the watch, up to 8 every 4 hours.
+Ship’s bell (half hour)|Ship’s bell: adds one stroke every 30 minutes.`.split('\n');
+const R=RAW.split('\n').map((l,i)=>{const[t,d,s,n,x]=l.split('|'),[ne,xe]=EN[i].split('|');return{t,d,s,n,x,ne,xe,c:i<51?0:i<62?1:i<73?2:3}});
+let L='es';const cats=[1,1,1,1,1,1];
+const SB=[[0,'Rutina de cuartel','Barracks routine','2-7,9-15,18,19,21-24,27,29-32,46-48'],[0,'Caballería y ganado','Cavalry and livestock','1,16,17,34,45'],[0,'Naval','Naval','0,33'],[0,'Honores y memoria','Honours and remembrance','8,20,25,26,28,49,50'],[0,'Alarmas y ataque','Alarms and attack','35-37'],[0,'Caza, banda y scouts','Hunt, band and scouts','38-44'],[1,'Cristianismo','Christianity','51,52,57-61'],[1,'Budismo, sintoísmo e hinduismo','Buddhism, Shinto and Hinduism','53-56'],[2,'Japón cotidiano','Everyday Japan','62-69'],[2,'Industria','Industry','70-72'],[3,'Cañones históricos','Historic cannons','73-75'],[3,'Torres y campanas de barco','Towers and ship bells','76-78'],[1,'Islam','Islam',''],[4,'Deporte y escena','Sport and stage',''],[4,'Pueblos del mundo','Peoples of the world',''],[4,'Espacio y aire','Space and air',''],[3,'Relojes monumentales','Monumental clocks',''],[3,'Puertos y faros','Harbours and lighthouses',''],[2,'Bolsa, parlamento y justicia','Markets, parliament and courts',''],[2,'Radio y televisión','Radio and television',''],[5,'Alba y aves','Dawn and birds',''],[5,'Insectos y noche','Insects and night','']],su=SB.map(()=>1);
+SB.forEach((s,j)=>s[3]&&s[3].split(',').forEach(p=>{const[a,b=a]=p.split('-').map(Number);for(let i=a;i<=b;i++)R[i].u=j}));
+const vis=r=>cats[r.c]&&su[r.u];
+const DY=[['fajr','V',1,12,'Fajr (Adhan)','Primera llamada a la oración del muecín, antes de salir el sol.','Fajr (Adhan)','The muezzin’s first call to prayer, before sunrise.'],['dhuhr','V',1,12,'Dhuhr (Adhan)','Llamada del mediodía solar: pausa en la actividad comercial y laboral.','Dhuhr (Adhan)','Solar-noon call: a pause in trade and work.'],['asr','V',1,12,'Asr (Adhan)','Llamada de media tarde que divide la segunda mitad del día.','Asr (Adhan)','Mid-afternoon call dividing the second half of the day.'],['mag','V',1,12,'Maghrib (Adhan)','Al ponerse el sol: fin del día solar y del ayuno en Ramadán.','Maghrib (Adhan)','At sunset: end of the solar day and of the Ramadan fast.'],['isha','V',1,12,'Isha (Adhan)','Quinta y última llamada diaria antes del descanso nocturno.','Isha (Adhan)','Fifth and last daily call, before night rest.'],['vis','K:3',1,6,'Vísperas','Oración solemne al caer el sol: cierra la jornada del monasterio.','Vespers','Solemn prayer at sundown, closing the monastery’s working day.'],['orac','B:L',0,3,'Toque de Oración','Toque solemne al ocaso en recuerdo de los caídos.','Prayer call','Solemn call at dusk in memory of the fallen.'],['sha1','P:a',1,7,'Shankha y Aarti (amanecer)','Caracola y campanas del ritual del fuego al salir el sol (India).','Shankha and Aarti (sunrise)','Conch and bells of the fire ritual at sunrise (India).'],['sha2','P:a',1,7,'Shankha y Aarti (atardecer)','Caracola y campanas del ritual del fuego al ponerse el sol (India).','Shankha and Aarti (sunset)','Conch and bells of the fire ritual at sunset (India).']];
+DY.forEach(d=>R.push({k:d[0],t:'00:00',d:'*',s:d[1],c:d[2],u:d[3],n:d[4],x:d[5],ne:d[6],xe:d[7]}));
+[['R',4,13,'Campana de boxeo','Claqueta de madera a los 2:50 y campana metálica que inicia y cierra cada asalto de 3 minutos.','Boxing bell','Wooden clapper at 2:50 and a metal bell that opens and closes each 3-minute round.'],['O',4,13,'Bocinas de regata','Cuenta atrás acústica (5, 4, 1 y 0 minutos) para la salida de los barcos de vela.','Regatta horns','Acoustic countdown (5, 4, 1 and 0 minutes) for the start of sailing races.'],['T:3',4,13,'Avisos de teatro','Tres avisos (15, 10 y 5 minutos antes de la función) para ocupar la butaca.','Theatre calls','Three calls (15, 10 and 5 minutes before curtain) to take your seat.'],['P:c',4,14,'Pututo y Pūtātara','Caracolas marinas andinas y maoríes que saludan el alba o convocan a la comunidad.','Pututu and Pūtātara','Andean and Māori conch shells greeting dawn or calling the community.'],['U',4,14,'Kulkul y tambores parlantes','Troncos huecos y tambores tonales que avisan a la aldea (Bali, África Occidental).','Kulkul and talking drums','Hollow logs and tonal drums alerting the village (Bali, West Africa).'],['A',4,15,'Despertador espacial (NASA)','Canción desde el control de misión para despertar a los astronautas.','Space wake-up call (NASA)','A song from mission control to wake the astronauts.']].forEach(d=>R.push({t:'od',d:'*',s:d[0],c:d[1],u:d[2],n:d[3],x:d[4],ne:d[5],xe:d[6]}));
+;`xx:q|*|west|3|16|Cuartos de Westminster (Big Ben)|La melodía de los cuartos de Londres; en punto, además, da las horas.|Westminster Quarters (Big Ben)|London’s quarter-hour melody; on the hour it also strikes the hours.
+xx:00|*|orloj|3|16|Reloj astronómico de Praga|De 9 a 23 h, en punto: canta el gallo dorado y repican las campanas mientras desfilan las figuras.|Prague astronomical clock|9:00 to 23:00, on the hour: the golden rooster crows and bells ring as the figures parade.
+11:00|*|glock|3|16|Glockenspiel de Múnich|Carrillón y autómatas del Ayuntamiento Nuevo.|Munich Glockenspiel|Carillon and moving figures of the New Town Hall.
+12:00|*|glock|3|16|Glockenspiel de Múnich (mediodía)|Carrillón y autómatas del Ayuntamiento Nuevo.|Munich Glockenspiel (noon)|Carillon and moving figures of the New Town Hall.
+12:00|*|caril|3|16|Carrillones de ayuntamiento|Brujas, Gante o Madrid: las campanas marcan el ritmo de la ciudad.|Town hall carillons|Bruges, Ghent or Madrid: bells set the pace of the city.
+23:59|F12-31|nye|3|16|Campanadas de Fin de Año (Puerta del Sol)|Los cuartos y las doce campanadas desde la Real Casa de Correos.|New Year’s Eve chimes (Puerta del Sol)|The quarters and twelve strokes from the Real Casa de Correos, Madrid.
+od|*|fog|3|17|Sirena de niebla|Tonos graves en clave para que los barcos reconozcan el faro sin verlo.|Foghorn|Coded low blasts so ships can identify a lighthouse without seeing it.
+06:00|*|lonja|3|17|Campana de lonja (mañana)|Anuncia la llegada de los barcos y la subasta del pescado.|Fish market bell (morning)|Announces the boats’ arrival and the fish auction.
+16:30|*|lonja|3|17|Campana de lonja (tarde)|Segunda subasta del pescado en el puerto.|Fish market bell (afternoon)|Second fish auction at the harbour.
+13:00|*|ball|3|17|Bola horaria (Greenwich, Cádiz, Sídney)|Cae la esfera del mástil y una señal confirma la hora a los navegantes.|Time ball (Greenwich, Cádiz, Sydney)|The ball drops down its mast and a signal confirms the time to sailors.
+09:00|1-5|open|2|18|Apertura de Bolsa (Madrid y Europa)|Campana que abre la sesión bursátil.|Opening bell (Madrid and Europe)|Bell that opens the trading session.
+17:30|1-5|open|2|18|Cierre de Bolsa (Madrid y Europa)|Campana que cierra la sesión bursátil.|Closing bell (Madrid and Europe)|Bell that closes the trading session.
+09:30|1-5|open|2|18|Opening Bell (Wall Street)|Apertura de la Bolsa de Nueva York, a su hora local.|Opening Bell (Wall Street)|New York Stock Exchange opening, at its local time.
+16:00|1-5|open|2|18|Closing Bell (Wall Street)|Cierre de la Bolsa de Nueva York, a su hora local.|Closing Bell (Wall Street)|New York Stock Exchange close, at its local time.
+od|*|div|2|18|Timbre de votación (Division Bell)|Timbre continuo que llama a los diputados antes de votar.|Division Bell|Continuous ringing that summons members before a vote.
+od|*|gavel|2|18|Mazo de juez o subastador|Golpe seco que abre una sesión, cierra una puja o levanta la sala.|Judge’s or auctioneer’s gavel|Sharp knock that opens a session, closes a bid or adjourns.
+xx:00|*|pips|2|19|Señales horarias de radio|Cinco pitidos cortos y uno largo que cae en la hora exacta (BBC, RNE).|Radio time pips|Five short pips and a long one on the exact hour (BBC, RNE).
+07:00|*|tvon|2|19|Inicio de emisión (carta de ajuste)|Sintonía que abría la programación de la mañana.|Station sign-on (test card)|Jingle that opened the morning broadcast.
+00:00|*|tvoff|2|19|Cierre de emisión|Sintonía que despedía la televisión por la noche.|Station sign-off|Jingle that closed television for the night.
+dawn|*|dawn|5|20|Coro del amanecer|Mirlos, petirrojos y zorzales, media hora antes de salir el sol.|Dawn chorus|Blackbirds, robins and thrushes, half an hour before sunrise.
+roost|*|rooster|5|20|Canto del gallo|El despertador rural, al salir el sol.|Rooster’s crow|The countryside alarm clock, at sunrise.
+12:00|*|cic|5|21|Chicharras|El calor del mediodía y la siesta mediterránea (de 12 a 16 h).|Cicadas|Midday heat and the Mediterranean siesta (12:00 to 16:00).
+21:00|*|night|5|21|Grillos y autillo|La noche que entra (de 21 a 00 h).|Crickets and scops owl|Nightfall (21:00 to 00:00).`.split('\n').forEach(l=>{const[t,d,a,c,u,n,x,ne,xe]=l.split('|'),k=t=='dawn'||t=='roost';R.push({t:k?'00:00':t,k:k?t:'',d,s:'Z:'+a,c:+c,u:+u,n,x,ne,xe,h:a=='orloj'?[9,23]:0})});
+const FL={es:'<svg viewBox="0 0 60 40"><rect width="60" height="40" fill="#AA151B"/><rect y="10" width="60" height="20" fill="#F1BF00"/></svg>',en:'<svg viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="13"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="8"/></svg>'};
+const S={es:{loc:'es-ES',pa:'▶ Reproducir desde ahora',ps:'⏹ Parar',on:'🔔 Sonido activado · pulsa para silenciar',off:'🔇 Sonido desactivado · pulsa para activar',ev:'Cada hora, media y cuartos',h1:'cada h',h2:'y media',h4:'cada ¼',nx:'Próximo: ',in:' · en ',no:'Hoy no quedan más toques fijos',cl:'Cerrar',ct:['Militar y naval','Religioso','Laboral y urbano','Tradiciones icónicas','Deporte, escena y mundo','Naturaleza'],wa:'Compartir en WhatsApp',od:'Toques a demanda (sin hora fija)',tx:'Toca para salir',it:'Qué es Bugle',ib:['<b>Qué es:</b> una agenda diaria de toques de corneta, campanas, sirenas y cañonazos de todo el mundo, con su hora y su significado.','<b>Reloj:</b> muestra el día y la hora con segundos, y la cuenta atrás hasta el próximo toque.','<b>Agenda:</b> solo aparecen los toques de hoy. Los pasados se atenúan y el próximo se resalta con un marco. Toca cualquiera para oírlo.','<b>Sonido:</b> empieza desactivado porque el navegador exige un toque previo. El botón lo activa y lo silencia al instante.','<b>Aviso:</b> a la hora de cada toque suena y se abre una ventanita con su explicación; se cierra sola a los 20 s. Si el sonido está silenciado, la ventanita sale igual.','<b>Sonidos:</b> son sintéticos (cornetas, campanas, gongs, cañones, sirenas, tambores, tablas y carrillones). Si coinciden varios, suenan uno tras otro.','<b>Horas:</b> solo toques de hora fija; Adhan, Vísperas y atardeceres no se incluyen. Se usa la hora de tu dispositivo.','<b>Categorías:</b> los botones de colores filtran la agenda, los avisos y los sonidos: lo que apagues ni se muestra ni suena. Debajo, las subcategorías afinan más el filtro.','<b>Extras:</b> las horas del Adhan, las Vísperas, el Toque de Oración y el Shankha y Aarti se calculan cada día con el sol en Tres Cantos; la sección «a demanda» suena al pulsar; el icono de pantalla abre el modo reloj de mesa; el deslizador regula el volumen y cada ventanita se puede compartir por WhatsApp.','<b>Idioma:</b> las banderas cambian entre español e inglés, también las explicaciones.']},en:{loc:'en-GB',pa:'▶ Play from now',ps:'⏹ Stop',on:'🔔 Sound on · tap to mute',off:'🔇 Sound off · tap to turn on',ev:'Every hour, half and quarter',h1:'hourly',h2:'half-hour',h4:'each ¼',nx:'Next: ',in:' · in ',no:'No more fixed calls today',cl:'Close',ct:['Military and naval','Religious','Work and urban','Iconic traditions','Sport, stage and world','Nature'],wa:'Share on WhatsApp',od:'On-demand calls (no fixed time)',tx:'Tap to exit',it:'What is Bugle',ib:['<b>What it is:</b> a daily agenda of bugle calls, bells, sirens and cannon shots from around the world, with their time and meaning.','<b>Clock:</b> shows the day and time with seconds, plus a countdown to the next call.','<b>Agenda:</b> only today’s calls are listed. Past ones fade and the next one is framed. Tap any to hear it.','<b>Sound:</b> it starts off because the browser needs a tap first. The button turns it on and mutes it instantly.','<b>Alert:</b> each call sounds at its time and opens a small window with its explanation, closing by itself after 20 s. If sound is muted, the window still appears.','<b>Sounds:</b> they are synthesised (bugles, bells, gongs, cannons, sirens, drums, boards and chimes). If several coincide, they play one after another.','<b>Times:</b> only fixed-time calls; Adhan, Vespers and sunset calls are not included. Your device time is used.','<b>Categories:</b> the coloured buttons filter the agenda, alerts and sounds: whatever you switch off is neither shown nor played. Below, the subcategories refine the filter further.','<b>Extras:</b> the Adhan, Vespers, Prayer call and Shankha and Aarti times are calculated daily from the sun in Tres Cantos; the on-demand section plays when tapped; the screen icon opens desk-clock mode; the slider sets the volume and every pop-up can be shared on WhatsApp.','<b>Language:</b> the flags switch between Spanish and English, explanations included.']}};
+const T=k=>S[L][k],nm=r=>L=='en'?r.ne:r.n,ds=r=>L=='en'?r.xe:r.x,lb=(r,n)=>r.t=='od'?'▶':r.t=='xx:q'?P(n.getHours())+':'+P(n.getMinutes()):r.t[0]=='x'?P(n.getHours())+r.t.slice(2):r.t;
+const P=n=>String(n).padStart(2,'0');
+const $=id=>document.getElementById(id);
+let A,mst,rev,on=false,busy=0,last=-1;
+function init(){if(A)return;A=new(window.AudioContext||window.webkitAudioContext)();mst=A.createGain();mst.gain.value=.8;rev=A.createConvolver();const n=A.sampleRate*2.4|0,b=A.createBuffer(2,n,A.sampleRate);for(let c=0;c<2;c++){const d=b.getChannelData(c);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/n,3)}rev.buffer=b;const rg=A.createGain();rg.gain.value=.4;rev.connect(rg);rg.connect(A.destination);mst.connect(A.destination);mst.connect(rev)}
+function nz(t,d,ty,fr,v,q=1){const b=A.createBuffer(1,A.sampleRate*d|0,A.sampleRate),a=b.getChannelData(0);for(let i=0;i<a.length;i++)a[i]=Math.random()*2-1;const s=A.createBufferSource(),f=A.createBiquadFilter(),g=A.createGain();s.buffer=b;f.type=ty;f.frequency.value=fr;f.Q.value=q;g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+d);s.connect(f);f.connect(g);g.connect(mst);s.start(t)}
+function tone(t,f,d,v,ty='sine',f2){const o=A.createOscillator(),g=A.createGain();o.type=ty;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.linearRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+Math.min(.02,d/4));g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(mst);o.start(t);o.stop(t+d+.05)}
+function bell(t,f,dec,v){[[.5,1],[1,.8],[1.19,.5],[1.5,.4],[2,.5],[2.74,.3],[3.5,.2],[4.2,.15]].forEach(([r,a])=>{const o=A.createOscillator(),g=A.createGain();o.frequency.value=f*r;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v*a,t+.005);g.gain.exponentialRampToValueAtTime(.0001,t+dec/(1+r*.4));o.connect(g);g.connect(mst);o.start(t);o.stop(t+dec)})}
+function brass(f,t,d){const o1=A.createOscillator(),o2=A.createOscillator(),lp=A.createBiquadFilter(),pk=A.createBiquadFilter(),g=A.createGain(),v=.45;o1.type=o2.type='sawtooth';o1.frequency.setValueAtTime(f*.97,t);o1.frequency.linearRampToValueAtTime(f,t+.05);o2.frequency.setValueAtTime(f*1.004,t);lp.type='lowpass';lp.Q.value=2;lp.frequency.setValueAtTime(500,t);lp.frequency.linearRampToValueAtTime(2600,t+.07);lp.frequency.linearRampToValueAtTime(1700,t+d);pk.type='peaking';pk.frequency.value=1100;pk.gain.value=6;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.04);g.gain.setValueAtTime(v,t+Math.max(.05,d-.06));g.gain.linearRampToValueAtTime(0,t+d+.06);o1.connect(lp);o2.connect(lp);lp.connect(pk);pk.connect(g);g.connect(mst);o1.start(t);o2.start(t);o1.stop(t+d+.1);o2.stop(t+d+.1);nz(t,Math.min(d,.5),'bandpass',2000,.04,1)}
+function chime(f,t){bell(t,f*2,1.8,.22)}
+const AD=[[440,.8],[392,.4],[370,.4],[440,.9],[392,.4],[370,.4],[311,.4],[294,1.4],[392,.8],[370,.4],[330,.4],[311,.9],[294,1.8]];
+function voice(f,t,d){const o=A.createOscillator(),l=A.createOscillator(),lg=A.createGain(),g=A.createGain();o.type='sawtooth';o.frequency.setValueAtTime(f*1.04,t);o.frequency.linearRampToValueAtTime(f,t+.1);l.frequency.value=5.5;lg.gain.value=f*.012;l.connect(lg);lg.connect(o.frequency);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.5,t+.08);g.gain.setValueAtTime(.5,t+d-.1);g.gain.linearRampToValueAtTime(0,t+d);[[700,.9],[1150,.6],[2600,.15]].forEach(([fr,v])=>{const b=A.createBiquadFilter(),h=A.createGain();b.type='bandpass';b.frequency.value=fr;b.Q.value=6;h.gain.value=v;o.connect(b);b.connect(h);h.connect(g)});g.connect(mst);o.start(t);l.start(t);o.stop(t+d+.05);l.stop(t+d+.05)}
+function tune(s,t,tp,vc){let x=0;for(const[,n,d]of s.matchAll(/([gceGC])([\d.]+)/g)){const du=d*tp;vc(FQ[n],t+x,du*.92);x+=du}return x}
+function fx(a,t,n,auto){const B=(x,f,d=2,v=.35)=>bell(t+x,f,d,v),N=(l,step,f,dec=1.8,x=0)=>{l.forEach((v,i)=>B(x+i*step,v,dec,.3));return x+l.length*step};
+const crow=x=>[[0,.18,500,750],[.25,.18,650,900],[.5,.2,800,1000],[.78,1,1100,650]].forEach(([o,d,f,g])=>{tone(t+x+o,f,d,.2,'sawtooth',g);tone(t+x+o,f*2,d,.07,'square',g*2)});
+const W=[[415,370,330,247],[330,415,370,247],[330,370,415,330],[415,330,370,247],[247,370,415,330]],Q=l=>{let x=0;l.forEach(i=>{x=N(W[i],.55,0,2,x)+.5});return x};
+if(a=='west'){const q=Math.floor(n.getMinutes()/15);let x=Q([[1,2,3,4],[0],[1,2],[3,4,0]][q]);if(!q){const h=n.getHours()%12||12;for(let i=0;i<h;i++)B(x+1+i*2,165,4,.5);x+=1+h*2}return x+2}
+if(a=='orloj'){crow(0);N([880,988,880,740,880,988],.3,0,1.2,2);return 6}
+if(a=='glock')return N([523,659,784,659,698,880,784,587,659,523],.45,0)+2;
+if(a=='caril')return N([784,659,698,587,659,784,1047],.5,0)+2;
+if(a=='nye'){const w=auto?28:0,g=auto?60:9;for(let i=0;i<4;i++){B(w+i*1.6,660,1.5);B(w+i*1.6+.4,523,1.5)}for(let i=0;i<12;i++)B(g+i*3,220,4,.55);return g+38}
+if(a=='fog'){[[0,3],[3.8,1],[5.4,1]].forEach(([x,d])=>{tone(t+x,98,d,.5,'sawtooth');tone(t+x,147,d,.25,'sawtooth')});return 7}
+if(a=='lonja'){for(let i=0;i<10;i++)B(i*.28,900,1,.3);return 4}
+if(a=='ball'){tone(t,900,1.4,.15,'sine',150);nz(t+1.5,1.2,'lowpass',300,1.5);tone(t+1.5,90,1,1,'sine',30);return 4}
+if(a=='open'){for(let i=0;i<14;i++)B(i*.17,1200,1.2,.25);return 4}
+if(a=='div'){for(let i=0;i<100;i++)tone(t+i*.06,i%2?1100:850,.06,.12,'square');return 6}
+if(a=='gavel'){[0,.5,1].forEach(x=>{nz(t+x,.08,'bandpass',900,1.2,4);tone(t+x,220,.15,.7,'triangle',90)});return 2}
+if(a=='pips'){for(let i=0;i<6;i++)tone(t+i,1000,i<5?.12:.5,.3);return 6}
+if(a=='tvon'||a=='tvoff'){const l=[392,523,659,784,659,880,784,1047];return N(a=='tvon'?l:[...l].reverse(),.35,0,1.5)+2}
+if(a=='dawn'){for(let i=0;i<45;i++){const x=Math.random()*5,f=2200+Math.random()*2500;for(let j=0;j<3;j++)tone(t+x+j*.11,f,.09,.07,'sine',f*(Math.random()+.6))}return 6}
+if(a=='rooster'){crow(0);crow(2.6);return 5}
+if(a=='cic'){for(let i=0;i<110;i++)nz(t+i*.045,.04,'bandpass',5200,(i%40<30?.35:.08),8);return 5}
+for(let i=0;i<12;i++)for(let j=0;j<3;j++)tone(t+i*.45+j*.05,4400,.035,.07);[1,3.6].forEach(x=>tone(t+x,1400,.3,.25,'sine',1320));return 6}
+function play(s,n=new Date(),auto){if(!on)return;const[k,a]=s.split(':'),t=Math.max(A.currentTime+.05,busy);let d=2;
+if(k=='B')d=tune(TU[a],t,{L:.55,S:.55,A:.2,H:.2,Q:.2,R2:.2}[a]||.3,brass);
+else if(k=='M')d=tune(MT[a],t,.45,chime)+2;
+else if(k=='K'){for(let i=0;i<a;i++)bell(t+i*2.2,330,4,.5);d=a*2.2+3}
+else if(k=='S'){const h=n.getHours()%4;let c=n.getMinutes()>=30?h*2+1:(h?h*2:8);for(let i=0;i<c;i++)bell(t+(i>>1)*1.5+(i&1)*.45,1100,2.2,.3);d=(c>>1)*1.5+2}
+else if(k=='G'){bell(t,98,8,.6);d=8}
+else if(k=='C'){nz(t,1.4,'lowpass',300,1.5);nz(t,.15,'lowpass',2500,.8);tone(t,90,1,1,'sine',30);nz(t+.25,3,'lowpass',140,.4);d=3.5}
+else if(k=='N'){tone(t,220,3,.25,'sawtooth',520);tone(t+3,520,2,.25,'sawtooth',520);tone(t+5,520,3,.2,'sawtooth',220);d=8}
+else if(k=='W'){for(let i=0;i<a;i++){tone(t+i*.9,2300,.55,.14,'sine',3100);nz(t+i*.9,.55,'bandpass',3000,.08,6)}d=a*.9}
+else if(k=='D'){if(a=='T'){let x=0,g=1.2;for(let i=0;i<8;i++){tone(t+x,150,.5,.9,'sine',45);nz(t+x,.2,'bandpass',700,.3);x+=g;g*=.85}d=x+1}else{for(let i=0;i<60;i++)nz(t+i*.055,.05,'highpass',2500,i%12?.2:.4);d=3.5}}
+else if(k=='X'){let x=0,g=.9;for(let i=0;i<a;i++){nz(t+x,.09,'bandpass',1700,.9,5);tone(t+x,700,.1,.4,'triangle',500);x+=g;g*=.82}d=x+.5}
+else if(k=='V'){let x=0;for(const[f,u]of AD){voice(f,t+x,u);x+=u}d=x+1}
+else if(k=='P'){const o=A.createOscillator(),lp=A.createBiquadFilter(),g=A.createGain();o.type='sawtooth';o.frequency.value=a=='c'?150:130;lp.type='lowpass';lp.frequency.value=650;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.7,t+.6);g.gain.setValueAtTime(.7,t+3);g.gain.linearRampToValueAtTime(0,t+3.8);o.connect(lp);lp.connect(g);g.connect(mst);o.start(t);o.stop(t+4);d=4;if(a=='a'){for(let i=0;i<10;i++)bell(t+4+i*.5,1500,1.2,.25);d=9.5}}
+else if(k=='R'){nz(t,.08,'bandpass',1800,.8,5);for(let i=0;i<3;i++)bell(t+.5+i*.45,1250,1.8,.35);d=2.8}
+else if(k=='O'){[0,3,6,7.3].forEach(x=>brass(117,t+x,1));d=9}
+else if(k=='T'){for(let i=0;i<a;i++){bell(t+i*1.6,1046,1.5,.3);bell(t+i*1.6+.45,784,1.8,.3)}d=a*1.6+1.5}
+else if(k=='U'){[0,.4,.6,1,1.4,1.6,1.8,2.2].forEach(x=>{tone(t+x,170,.35,.8,'sine',110);nz(t+x,.12,'bandpass',500,.5,3)});d=3}
+else if(k=='A'){d=tune('c.5e.5G.5C1G.5C.5G.5e.5c2',t,.4,chime)+2}
+if(k=='Z')d=fx(a,t,n,auto);busy=t+d+1}
+function ok(s,n){if(s=='*')return 1;if(s[0]=='D')return s.slice(1).split(',').includes(''+n.getDate());if(s[0]=='F')return s.slice(1)==(n.getMonth()+1)+'-'+n.getDate();const d=n.getDay();return s.split(',').some(p=>{const[a,b]=p.split('-').map(Number);return b==null?d==a:(d>=a&&d<=b)})}
+let qu=null,qt,cur=-1;
+function paint(){const p=$('pa'),r=R[cur];p.className=qu?'on':'';p.textContent=qu?T('ps')+(r?' · '+r.t+' '+nm(r):''):T('pa');document.querySelectorAll('#ag .r').forEach(e=>e.classList.toggle('now',+e.dataset.i==cur))}
+function halt(){if(!qu)return;qu=null;cur=-1;clearTimeout(qt);A.close();A=null;init();busy=0;ui()}
+function step(){const r=qu.shift();if(!r){qu=null;cur=-1;paint();return}if(!vis(r))return step();cur=R.indexOf(r);const n=new Date(),[h,m]=r.t.split(':');n.setHours(+h,+m,0);play(r.s,n);paint();const e=document.querySelector('#ag .now');if(e)scrollTo(0,Math.max(0,e.getBoundingClientRect().top+scrollY-$('top').offsetHeight-12));qt=setTimeout(step,Math.max(1,busy-A.currentTime)*1000)}
+function ui(){const b=$('bt');b.className=on?'on':'';b.textContent=on?T('on'):T('off');if(mst)mst.gain.value=on?$('vo').value/100:0;paint()}
+$('bt').onclick=()=>{init();A.resume();on=!on;busy=0;if(!on)halt();ui()};
+$('pa').onclick=()=>{if(qu)return halt();init();A.resume();on=true;busy=0;ui();const n=new Date(),hm=P(n.getHours())+':'+P(n.getMinutes()),l=R.filter(r=>vis(r)&&ok(r.d,n)&&/\d/.test(r.t[0])&&r.t>=hm).sort((a,b)=>a.t<b.t?-1:1);if(!l.length){$('pa').textContent=T('no');return}qu=l;step()};
+let pt;
+function pop(l,n){$('pc').innerHTML=l.map(r=>`<div class="t">${lb(r,n)}</div><h2>${nm(r)}</h2><p>${ds(r)}</p>`).join('<hr>')+'<a class="wa"'+(AND||IOS?'':' target="_blank" rel="noopener"')+' href="'+wal('🎺 Bugle\n'+l.map(r=>lb(r,n)+' · '+nm(r)+'\n'+ds(r)).join('\n\n')+'\nhttps://easylandx.github.io/bugle/')+'">'+T('wa')+'</a>';$('pop').className='o';clearTimeout(pt);pt=setTimeout(()=>$('pop').className='',20000)}
+$('x').onclick=()=>{$('pop').className=''};
+function setL(){document.documentElement.lang=L;$('lg').innerHTML=['es','en'].map(k=>`<i class="${k==L?'a':''}">${FL[k]}</i>`).join('');$('ct').innerHTML=T('ct').map((s,i)=>`<button class="k${i}${cats[i]?'':' off'}" data-k="${i}">${s}</button>`).join('');const sl=$('sb').scrollLeft;$('sb').innerHTML=SB.map((s,j)=>cats[s[0]]?`<button class="k${s[0]}${su[j]?'':' off'}" data-j="${j}">${L=='en'?s[2]:s[1]}</button>`:'').join('');$('sb').scrollLeft=sl;$('x').textContent=T('cl');$('tx').textContent=T('tx');$('inf').title=T('it');ui()}
+$('lg').onclick=()=>{L=L=='es'?'en':'es';setL();render(new Date());tick()};
+$('ct').onclick=e=>{const b=e.target.closest('button');if(!b)return;cats[b.dataset.k]^=1;setL();render(new Date());tick()};
+$('vo').oninput=ui;$('tm').onclick=()=>tab(1);$('tb').onclick=()=>tab(0);
+$('sb').onclick=e=>{const b=e.target.closest('button');if(!b)return;su[b.dataset.j]^=1;setL();render(new Date());tick()};
+$('inf').onclick=()=>{$('pc').innerHTML=`<div class="i"><h2>${T('it')}</h2><ul>${T('ib').map(s=>'<li>'+s+'</li>').join('')}</ul></div>`;clearTimeout(pt);$('pop').className='o'};
+function fire(n){const hm=P(n.getHours())+':'+P(n.getMinutes()),l=R.filter(r=>vis(r)&&ok(r.d,n)&&(!r.h||n.getHours()>=r.h[0]&&n.getHours()<=r.h[1])&&(r.t=='xx:q'?n.getMinutes()%15==0:r.t[0]=='x'?r.t.slice(2)==':'+P(n.getMinutes()):r.t==hm));if(!l.length)return;pop(l,n);l.forEach(r=>r.s!='Z:pips'&&play(r.s,n,1))}
+function render(n){const hm=P(n.getHours())+':'+P(n.getMinutes()),td=R.filter(r=>vis(r)&&ok(r.d,n)),fx=td.filter(r=>/\d/.test(r.t[0])).sort((a,b)=>a.t<b.t?-1:1),rc=td.filter(r=>r.t[0]=='x'),od=td.filter(r=>r.t=='od'),nx=fx.find(r=>r.t>hm);
+const row=(r,c)=>`<div class="r k${r.c} ${c}" data-i="${R.indexOf(r)}"><b>${r.t=='od'?'▶':r.t[0]=='x'?(r.t=='xx:00'?T('h1'):r.t=='xx:q'?T('h4'):T('h2')):r.t}</b><div><h3>${nm(r)}</h3><p>${ds(r)}</p></div></div>`;
+const st=scrollY;$('ag').innerHTML=fx.map(r=>row(r,r.t<=hm?'p':(r==nx?'nx':''))).join('')+'<h2 class="s">'+T('ev')+'</h2>'+rc.map(r=>row(r,'')).join('')+(od.length?'<h2 class="s">'+T('od')+'</h2>'+od.map(r=>row(r,'')).join(''):'');
+paint();scrollTo(0,st);const e=document.querySelector('#ag .nx');if(e&&last<0)scrollTo(0,Math.max(0,e.getBoundingClientRect().top+scrollY-$('top').offsetHeight-80))}
+$('ag').onclick=e=>{const r=e.target.closest('.r');if(!r)return;if(!on){init();A.resume();on=true;ui()}busy=0;const q=R[+r.dataset.i],n=new Date();play(q.s,n);pop([q],n)};
+const hx=c=>[1,3,5].map(i=>parseInt(c.substr(i,2),16));
+const K=[[0,'#050b3a','#1a2fa0'],[5,'#070f50','#1f3bb8'],[7,'#5b2bd9','#ff7a45'],[10,'#1e88ff','#6fd3ff'],[13,'#0077ff','#00c8ff'],[17,'#0a5ce0','#ffb02e'],[19.5,'#3b1fa8','#ff5a36'],[22,'#0d1260','#3a1aa0'],[24,'#050b3a','#1a2fa0']];
+function sky(n){const h=n.getHours()+n.getMinutes()/60,i=K.findIndex((k,j)=>h>=k[0]&&h<K[j+1][0]),f=(h-K[i][0])/(K[i+1][0]-K[i][0]),s=document.documentElement.style;[1,2].forEach(c=>s.setProperty('--g'+c,'rgb('+hx(K[i][c]).map((v,j)=>Math.round(v+(hx(K[i+1][c])[j]-v)*f))+')'))}
+function sun(n,a){const r=Math.PI/180,N=Math.floor((Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())-Date.UTC(n.getFullYear(),0,0))/864e5),g=2*Math.PI/365*(N-1),eq=229.18*(7.5e-5+.001868*Math.cos(g)-.032077*Math.sin(g)-.014615*Math.cos(2*g)-.040849*Math.sin(2*g)),dc=.006918-.399912*Math.cos(g)+.070257*Math.sin(g)-.006758*Math.cos(2*g)+.000907*Math.sin(2*g)-.002697*Math.cos(3*g)+.00148*Math.sin(3*g),la=40.6*r;if(a=='A')a=Math.atan(1/(1+Math.tan(Math.abs(la-dc))))/r;const c=(Math.sin(a*r)-Math.sin(la)*Math.sin(dc))/(Math.cos(la)*Math.cos(dc)),h=Math.acos(Math.max(-1,Math.min(1,c)))/r*4,nn=734.8-eq-n.getTimezoneOffset();return[nn-h,nn+h,nn]}
+function fix(n){const a=sun(n,-.833),f=sun(n,-18),i=sun(n,-17),s=sun(n,'A'),m={fajr:f[0],sha1:a[0],dhuhr:a[2]+2,asr:s[1],mag:a[1],vis:a[1]-2,orac:a[1]+1,sha2:a[1]+3,dawn:a[0]-30,roost:a[0],isha:i[1]};R.forEach(r=>{if(r.k){const v=Math.round(m[r.k]);r.t=P(v/60|0)+':'+P(v%60)}})}
+const UA=navigator.userAgent,AND=/Android/i.test(UA),IOS=/iPhone|iPad|iPod/i.test(UA)||(/Macintosh/.test(UA)&&navigator.maxTouchPoints>1);
+function wal(t){const q='text='+encodeURIComponent(t);return AND?'intent://send?'+q+'#Intent;scheme=whatsapp;package=com.whatsapp;end':IOS?'https://wa.me/?'+q:'https://web.whatsapp.com/send?'+q}
+let wl;async function tab(o){$('tb').className=o?'o':'';try{if(o)await document.documentElement.requestFullscreen();else if(document.fullscreenElement)await document.exitFullscreen()}catch(e){}try{if(o)wl=await navigator.wakeLock.request('screen');else if(wl){wl.release();wl=null}}catch(e){}}
+let pp;function tick(){const n=new Date();if(n.getMinutes()==59&&n.getSeconds()>=53&&pp!=n.getHours()){const r=R.find(r=>r.s=='Z:pips');if(on&&vis(r)){pp=n.getHours();busy=A.currentTime+55-n.getSeconds()-n.getMilliseconds()/1000;play(r.s,n)}}$('dt').textContent=n.toLocaleDateString(T('loc'),{weekday:'long',day:'numeric',month:'long',year:'numeric'}).replace(/ de /g,' ');$('ck').textContent=P(n.getHours())+':'+P(n.getMinutes())+':'+P(n.getSeconds());
+const k=n.getHours()*60+n.getMinutes();if(k!=last){sky(n);fix(n);const f=last>=0;if(f)fire(n);render(n);last=k}
+const hm=P(n.getHours())+':'+P(n.getMinutes()),nx=R.filter(r=>vis(r)&&ok(r.d,n)&&/\d/.test(r.t[0])&&r.t>hm).sort((a,b)=>a.t<b.t?-1:1)[0];
+if(nx){const[h,m]=nx.t.split(':').map(Number),s=(h*3600+m*60)-(n.getHours()*3600+n.getMinutes()*60+n.getSeconds());$('nx').textContent=T('nx')+nm(nx)+T('in')+P(s/3600|0)+':'+P(s%3600/60|0)+':'+P(s%60)}else $('nx').textContent=T('no');$('tc').textContent=$('ck').textContent;$('tn').textContent=$('nx').textContent;$('td').textContent=$('dt').textContent}
+setL();tick();setInterval(tick,250);
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script>
+</body>
+</html>
